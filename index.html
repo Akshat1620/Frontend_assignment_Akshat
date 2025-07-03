@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3D Solar System Simulation</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div id="control-panel" style="position: fixed; top: 10px; right: 10px; background: rgba(0,0,0,0.7); color: white; padding: 10px; max-width: 300px; font-family: Arial, sans-serif; overflow-y: auto; max-height: 90vh;">
+        <h3>Planet Orbital Speed Control</h3>
+        <form id="speed-form">
+            <!-- Sliders will be inserted here by script -->
+        </form>
+        <button id="pause-resume-btn" style="margin-top: 10px; width: 100%;">Pause</button>
+        <button id="dark-light-toggle-btn" style="margin-top: 10px; width: 100%;">Toggle Dark/Light Mode</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <script src="solar-system.js"></script>
+</body>
+</html>
