@@ -22,6 +22,21 @@ Responsive product listing page built with **Next.js** and **Tailwind CSS**.
 npm run build
 ```
 
+## GitHub and deployment
+
+1. Create a new GitHub repository.
+2. Add the remote URL and push:
+   ```bash
+git remote add origin https://github.com/<your-username>/<repo-name>.git
+git branch -M main
+git push -u origin main
+```
+3. Deploy on Vercel:
+   - Sign in at https://vercel.com
+   - Import the GitHub repo
+   - Use the default Next.js settings
+   - Deploy the site
+
 ## Project structure
 
 - `app/` — Next.js app directory
